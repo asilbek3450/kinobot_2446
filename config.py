@@ -1,0 +1,3 @@
+BOT_TOKEN = "7770700132:AAHFpi7UHkmwERFFEZ9sGiekUKpoPD64ryA"
+ADMINS = [364603275]  # Admin ID lari
+DB_NAME = "cinema_bot.db"
